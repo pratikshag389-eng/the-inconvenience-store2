@@ -1,0 +1,6 @@
+{
+  "name": "Inconvenience Store",
+  "description": "The world's worst online shopping store—a polished, intentionally inconvenient editorial shopping experience with Regret Bot, Rage Meter, and a three-step checkout ending in a ₹0 receipt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
